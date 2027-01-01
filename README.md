@@ -6,7 +6,7 @@ The project connects the mathematical formulation of a serial pendulum to an int
 
 ## The finish line 
  
-The goal is to verify that, for massless rods of fixed length l with mass subdivided among the pendulums (i.e not increasing as you increase the number of pendulums, evenly divided among the bobs), the resulting continuum resembles a wave equation both energetically and mathematically.  Logic dictates this truth, but whether it is true remains to be seen.
+The goal is to verify that, for massless rods of fixed length l with point masses subdivided among the pendulums (i.e not increasing mass as you increase the number of pendulums, evenly divided among the bobs), with no friction in a 2-D plane with no damping or external forcing unless specified, the resulting continuum resembles a wave equation both energetically and mathematically.  Logic dictates this truth, but whether it is true remains to be seen.
 
 
 ## Mathematical model
