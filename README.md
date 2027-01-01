@@ -4,6 +4,9 @@ A generalized N-pendulum model derived by hand using Lagrangian mechanics and im
 
 The project connects the mathematical formulation of a serial pendulum to an interactive desktop simulation. It uses NumPy for linear algebra, SciPy for numerical integration, Tkinter for configuration, and pygame-ce for rendering.
 
+The goal is to verify that, for massless rods of fixed length l with mass subdivided among the pendulums (i.e not increasing as you increase the number of pendulums, evenly divided among the bobs), the resulting continuum resembles a wave equation both energetically and mathematically.  Logic dictates this truth, but whether it is true remains to be seen.
+
+
 ## Mathematical model
 
 The equations of motion are expressed in matrix form:
