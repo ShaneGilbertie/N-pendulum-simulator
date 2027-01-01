@@ -9,6 +9,8 @@ The project connects the mathematical formulation of a serial pendulum to an int
 The goal is to verify that, for massless rods of fixed length l with point masses subdivided among the pendulums (i.e not increasing mass as you increase the number of pendulums, evenly divided among the bobs), with no friction in a 2-D plane with no damping or external forcing unless specified, the resulting continuum resembles a wave equation both energetically and mathematically.  Logic dictates this truth, but whether it is true remains to be seen.
 
 
+For the continuum study, both total mass and total length are held fixed: each link has mass $M/N$ and length $L/N$. The original desktop configuration remains unchanged.
+
 ## Mathematical model
 
 The equations of motion are expressed in matrix form:
@@ -78,8 +80,16 @@ docs/
 requirements.txt           Python dependencies
 ```
 
+## Research progress
+
+The current investigation is titled **Nonlinear Dynamics and Emergent Continuum Behavior in Generalized N-Pendulum Systems**.
+
+- [Research log](docs/RESEARCH_LOG.md) — dated development notes, mathematical results, and next questions.
+- [Phase II verification results](docs/phase-ii/README.md) — reproducible experiments, raw CSV data, and figures.
+- [Aligned-chain conditioning derivation](docs/phase-ii/CONDITIONING.md).
+
 ## Further work
 
-Future investigations will examine energy drift, solver tolerances, sensitivity to initial conditions, and scaling with the number of pendulums. See the [roadmap](docs/ROADMAP.md). Experimental results will be added as they are produced and verified.
+Initial numerical verification has been completed. The next phase investigates sensitivity to initial conditions and nonlinear dynamics. See the [roadmap](docs/ROADMAP.md). Experimental results will be added as they are produced and verified.
 
 **Author:** Shane Gilbertie

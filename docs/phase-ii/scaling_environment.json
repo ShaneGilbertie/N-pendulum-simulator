@@ -1,0 +1,9 @@
+{
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "fixed_mass_kg": 1.0,
+  "fixed_length_m": 1.0,
+  "gravity_m_s2": 9.81,
+  "timing_repeats": 3,
+  "runtime_note": "Machine-dependent median of three integrations; no plotting."
+}

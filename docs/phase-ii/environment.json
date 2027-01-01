@@ -1,0 +1,8 @@
+{
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "reference_angle_disagreement_rad": 1.676839223030413e-12,
+  "default_rtol": 1e-09,
+  "default_atol": 1e-11,
+  "gravity_m_s2": 9.81
+}
